@@ -99,3 +99,6 @@ Go to Google Colab and sign in with a Google account.
 **4. Save Your Work**
 - Use File > Save a copy in Drive to save your progress.
 - You can later File > Download .ipynb to keep a local copy.
+
+## Test your local setup
+- Run ```env_test.ipynb``` to check your setup
