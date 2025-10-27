@@ -1,0 +1,10 @@
+qiskit
+qiskit-aer
+matplotlib
+pylatexenc
+sympy
+ipykernel
+qiskit[visualization]
+qiskit-ibm-runtime
+qiskit_qasm3_import
+numpy
