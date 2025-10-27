@@ -1,5 +1,5 @@
 # Qiskit FallFest 2025
-
+⚠️ `workshop.ipynb` we will uploaded 15 minutes before the workshop starts
 ## Setup Guide
 
 Welcome! 🎉  
@@ -40,7 +40,7 @@ git clone https://github.com/ucquantumclub/QiskitFallFest2025
 
 If you have a ZIP:
 - Unzip it
-- Open the folder in VS Code or IntelliJ
+- Open the folder in VS Code (https://code.visualstudio.com/download) or IntelliJ 
 
 ### 3. Create and Activate a Virtual Environment
 We’ll use a venv to keep dependencies isolated.
@@ -61,7 +61,8 @@ You’ll know it’s active when your terminal prompt starts with (venv).
 
 ### 4. Install Dependencies
 Install everything from the provided requirements.txt:
-- pip install -r requirements.txt
+
+``` pip install -r requirements.txt ```
 
 ### 5. Open the Project in VS Code or IntelliJ
 **VS Code**
